@@ -1,6 +1,6 @@
 # Spendly — Smart Expense Tracker
 
-A modern, responsive expense tracking web app built with React and Tailwind CSS. Track daily expenses by category, filter and analyze them over time, and visualize spending with interactive charts. All data persists in your browser via `localStorage`.
+A modern, responsive expense tracking web app built with React and Tailwind CSS. Track daily expenses by category, filter and analyze them over time and visualize spending with interactive charts. All data persists in your browser via `localStorage`.
 
 ![React](https://img.shields.io/badge/React-18-61dafb?logo=react) ![Vite](https://img.shields.io/badge/Vite-5-646cff?logo=vite) ![Tailwind](https://img.shields.io/badge/Tailwind-3-06b6d4?logo=tailwindcss)
 
@@ -53,24 +53,7 @@ npm run preview
 
 The production bundle is generated in `dist/`.
 
-## Deployment
 
-### Netlify
-
-1. Push this repo to GitHub.
-2. On Netlify, click **Add new site → Import from Git**.
-3. Select the repo. Settings are auto-detected from `netlify.toml`:
-   - Build command: `npm run build`
-   - Publish directory: `dist`
-4. Deploy.
-
-### Render
-
-1. Push to GitHub.
-2. On Render, create a new **Static Site**.
-3. Build command: `npm run build`
-4. Publish directory: `dist`
-5. Deploy.
 
 ## Project Structure
 
@@ -121,4 +104,4 @@ Theme and currency preferences are persisted in their own keys.
 
 ## License
 
-MIT
+This project is open-source and available under the MIT License.
